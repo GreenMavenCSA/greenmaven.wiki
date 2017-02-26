@@ -1,0 +1,25 @@
+This is an environment setup for the landing page. Most things you'll need (e.g. Tomcat, MySQL, Apache) can be downloaded and installed via yum, npm, etc. - but for my Windows environments I tend to just download the packages and install them directly.
+
+The following instructions assume you've cloned/forked the greenmaven repository and have installed [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Maven](http://maven.apache.org/install.html).
+
+Database Installation:
+
+* Install MySQL community edition. You can do this via download or yum on Linux.
+* `cd <greenmaven_root>/database`
+* `mvn clean install -Preset-db`
+* Note: database updates are maintained with [Flyway](https://flywaydb.org/)
+
+Services Installation:
+
+* Install [Tomcat 8](https://tomcat.apache.org/download-80.cgi) or newer
+* `cd <greenmaven_root>/landing-page/landing-page-service`
+* `mvn clean install`
+* copy <greenmaven_root>/landing-page/landing-page-service/target/landing-page.war to <tomcat_install>/webapps
+* Start tomcat
+
+Web/UI Installation:
+
+* Install Apache Web Server (this is a massive PITA on Windows; you can also deploy to Tomcat)
+* Copy everything in <greenmaven_root>/landing-page/landing-page-ui/src/main/webapp/landing-page to /var/www/html/ (for Apache WS) or <tomcat_install>/webapps/greenmaven/
+* Note: since the release of the latest polymer-cli on or around 2/22/2017, our build has stopped working. There was a known [issue](https://github.com/Polymer/polymer-cli/issues/369) with building iron-ajax components that we resolved by moving to polymer-cli@next, but the latest release caused a conflict here as well.
+* Even though we're not currently using the Polymer build, it might be helpful to have the cli installed. `npm install -g bower` and then `npm install -g polymer-cli`
