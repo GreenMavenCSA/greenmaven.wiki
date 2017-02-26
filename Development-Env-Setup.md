@@ -12,10 +12,18 @@ Database Installation:
 Services Installation:
 
 * Install [Tomcat 8](https://tomcat.apache.org/download-80.cgi) or newer
+* Add the minimal [CORS filter](https://tomcat.apache.org/tomcat-7.0-doc/config/filter.html#CORS_Filter) to <tomcat_install>/conf/server.xml
 * `cd <greenmaven_root>/landing-page/landing-page-service`
 * `mvn clean install`
 * copy <greenmaven_root>/landing-page/landing-page-service/target/landing-page.war to <tomcat_install>/webapps
 * Start tomcat
+
+Externalized Properties ([Krausening](https://bitbucket.org/askllc/krausening))
+
+* Create folders 'base' and 'localhost' in <tomcat_install>/conf/krausening
+* Add a file farmhacker.properties to each folder
+* Set the contents of that file as follows
+* Add `set JAVA_OPTS=-DKRAUSENING_BASE="C:/dev/tomcat8/conf/krausening/base" -DKRAUSENING_EXTENSION="C:/dev/tomcat8/conf/krausening/localhost"` to Tomcat's startup.[bat/sh] file, 
 
 Web/UI Installation:
 
