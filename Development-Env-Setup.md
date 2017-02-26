@@ -8,6 +8,7 @@ Database Installation:
 * `cd <greenmaven_root>/database`
 * `mvn clean install -Preset-db`
 * Note: database updates are maintained with [Flyway](https://flywaydb.org/)
+* [[Making changes to the database via Flyway]]
 
 Services Installation:
 
