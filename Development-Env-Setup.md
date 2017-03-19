@@ -29,8 +29,4 @@ Externalized Properties ([Krausening](https://bitbucket.org/askllc/krausening))
 
 Web/UI Installation:
 
-* Install Apache Web Server (this is a massive PITA on Windows; you can also deploy to Tomcat)
-* If Tomcat is running on a port other than 8080 (or somewhere other than localhost) you'll need to update the global JS properties at <greenmaven_root>/landing-page/landing-page-ui/src/main/webapp/landing-page/properties_base/farmhacker-properties.js
-* Copy everything in <greenmaven_root>/landing-page/landing-page-ui/src/main/webapp/landing-page to /var/www/html/ (for Apache WS) or <tomcat_install>/webapps/greenmaven/
-* Note: since the release of the latest polymer-cli on or around 2/22/2017, our build has stopped working. There was a known [issue](https://github.com/Polymer/polymer-cli/issues/369) with building iron-ajax components that we resolved by moving to polymer-cli@next, but the latest release caused a conflict here as well.
-* Even though we're not currently using the Polymer build, it might be helpful to have the cli installed. `npm install -g bower` and then `npm install -g polymer-cli`
+* Currently everything's running with Polymer. CD to the UI folder (e.g. inventory/inventory-ui/src/main/webapp/inventory) and run `polymer serve --open`
