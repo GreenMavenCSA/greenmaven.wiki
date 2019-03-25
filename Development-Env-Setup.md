@@ -7,7 +7,7 @@ To make things easy, we're moving as much setup as possible to Docker. Download 
 
 ## Docker Installation/Setup
 
-Once you've installed Docker and Maven, execute the following commands from the project root (version 3+):
+Once you've installed Docker and Maven (version 3+, execute the following commands from the project root:
 
 * `mvn clean install`
 * `docker-compose up`
