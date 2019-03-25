@@ -9,6 +9,7 @@ To make things easy, we're moving as much setup as possible to Docker. Download 
 
 Once you've installed Docker and Maven (version 3+, execute the following commands from the project root:
 
+* `git checkout dev`
 * `mvn clean install`
 * `docker-compose up`
 * `cd database`
