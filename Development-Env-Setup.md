@@ -1,15 +1,25 @@
 To make things easy, we're moving as much setup as possible to Docker. Download Docker [here](https://docs.docker.com/docker-for-mac/install/).
 
+**Current Roadmap**
+* Move database and service tier to Docker (done 3/25/2019)
+* Convert existing UI tier to Angular (est. 4/15/2019)
+* Dockerize UI tier (4/15/2019)
 
 ## Docker Installation
 
-**Current Roadmap**
+Once you've installed Docker and Maven, execute the following commands from the project root (version 3+):
 
+* `mvn clean install`
+* `docker-compose up`
+* `cd database`
+* `mvn clean install -Preset-db`
 
+Test that everything's running by hitting http://localhost:8280/inventory/rest/catalogService/ping in a browser.
 
-Once you've installed docker, simply run `docker-compose up` from the root.
+From this point you can start working on services, break and debug on an IDE, etc.
 
 ## Manual Installation/Setup
+### This is for reference and no longer being updated or guaranteed to be accurate
 
 This is an environment setup for the landing page. Most things you'll need (e.g. Tomcat, MySQL, Apache) can be downloaded and installed via yum, npm, etc. - but for my Windows environments I tend to just download the packages and install them directly.
 
