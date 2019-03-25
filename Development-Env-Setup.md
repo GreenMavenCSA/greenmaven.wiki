@@ -5,7 +5,7 @@ To make things easy, we're moving as much setup as possible to Docker. Download 
 * Convert existing UI tier to Angular (est. 4/15/2019)
 * Dockerize UI tier (4/15/2019)
 
-## Docker Installation
+## Docker Installation/Setup
 
 Once you've installed Docker and Maven, execute the following commands from the project root (version 3+):
 
@@ -19,7 +19,7 @@ Test that everything's running by hitting http://localhost:8280/inventory/rest/c
 From this point you can start working on services, break and debug on an IDE, etc.
 
 ## Manual Installation/Setup
-### This is for reference and no longer being updated or guaranteed to be accurate
+### This is for reference and no longer being updated or guaranteed to be accurate. DOCKER IS THE WAY TO GO!
 
 This is an environment setup for the landing page. Most things you'll need (e.g. Tomcat, MySQL, Apache) can be downloaded and installed via yum, npm, etc. - but for my Windows environments I tend to just download the packages and install them directly.
 
