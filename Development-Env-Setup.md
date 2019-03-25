@@ -1,3 +1,16 @@
+To make things easy, we're moving as much setup as possible to Docker. Download Docker [here](https://docs.docker.com/docker-for-mac/install/).
+
+
+## Docker Installation
+
+**Current Roadmap**
+
+
+
+Once you've installed docker, simply run `docker-compose up` from the root.
+
+## Manual Installation/Setup
+
 This is an environment setup for the landing page. Most things you'll need (e.g. Tomcat, MySQL, Apache) can be downloaded and installed via yum, npm, etc. - but for my Windows environments I tend to just download the packages and install them directly.
 
 The following instructions assume you've cloned/forked the greenmaven repository and have installed [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Maven](http://maven.apache.org/install.html).
